@@ -59,8 +59,8 @@ function RegisterForm() {
       if (!data.user) {
         setError("Error al crear el usuario. Por favor, intenta de nuevo.");
         setLoading(false);
-        return;
-      }
+            return;
+          }
 
       // El trigger automáticamente crea el registro en usuarios
       // No necesitamos verificar ni crear manualmente

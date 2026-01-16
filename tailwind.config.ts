@@ -33,13 +33,6 @@ const config: Config = {
           800: "#262626",
           900: "#171717",
         },
-      },
-      fontFamily: {
-        sans: ["Poppins", "system-ui", "sans-serif"],
-        poppins: ["Poppins", "sans-serif"],
-        montserrat: ["Montserrat", "sans-serif"],
-      },
-      colors: {
         cream: "#FAF8F3",
         beige: "#F5F1EB",
         "warm-beige": "#E8DFD4",
@@ -47,6 +40,11 @@ const config: Config = {
         "dark-brown": "#6B5638",
         "light-brown": "#A68B6B",
         gold: "#D4AF37",
+      },
+      fontFamily: {
+        sans: ["Poppins", "system-ui", "sans-serif"],
+        poppins: ["Poppins", "sans-serif"],
+        montserrat: ["Montserrat", "sans-serif"],
       },
     },
   },
