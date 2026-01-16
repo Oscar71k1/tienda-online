@@ -1,0 +1,27 @@
+import { createClient } from "@/lib/supabase/server";
+import { NextResponse } from "next/server";
+
+export async function GET() {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  if (!user) {
+    return NextResponse.json({ user: null, role: null });
+  }
+
+  const { data } = await supabase
+    .from("usuarios")
+    .select("role")
+    .eq("id", user.id)
+    .single();
+
+  return NextResponse.json({
+    user: {
+      id: user.id,
+      email: user.email,
+    },
+    role: data?.role || null,
+  });
+}

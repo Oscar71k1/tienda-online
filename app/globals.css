@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Importar sistema de diseño premium */
+@import './styles/theme.css';
+@import './styles/navbar.css';
+@import './styles/hero.css';
+@import './styles/collections.css';
+@import './styles/products.css';
+@import './styles/footer.css';
+
+@layer components {
+  /* Botones compatibles con el tema premium */
+  .btn-primary {
+    background: var(--gradient-primary);
+    color: var(--color-white);
+    padding: 0.625rem 1.5rem;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-family: 'Nunito', sans-serif;
+    transition: all var(--transition-base);
+    border: none;
+    cursor: pointer;
+    box-shadow: var(--shadow-layer-2);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    position: relative;
+    z-index: 1;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-layer-3);
+    opacity: 1;
+  }
+
+  .btn-primary:active {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .btn-primary:focus {
+    outline: none;
+    box-shadow: var(--shadow-layer-3), 0 0 0 3px rgba(37, 99, 235, 0.2);
+    opacity: 1;
+  }
+
+  .btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  .btn-secondary {
+    background-color: transparent;
+    color: var(--color-primary);
+    padding: 0.625rem 1.5rem;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-family: 'Nunito', sans-serif;
+    transition: all var(--transition-base);
+    border: 2px solid var(--color-primary);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    position: relative;
+    z-index: 1;
+  }
+
+  .btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    opacity: 1;
+  }
+
+  .btn-danger {
+    background-color: #dc2626;
+    color: var(--color-white);
+    padding: 0.625rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-danger:hover {
+    background-color: #b91c1c;
+  }
+
+  .input-field {
+    width: 100%;
+    padding: 0.625rem 1rem;
+    border: 1px solid var(--color-gray-300);
+    border-radius: 0.5rem;
+    background-color: var(--color-white);
+    color: var(--color-text-dark);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-family: 'Nunito', sans-serif;
+  }
+
+  .input-field:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  }
+
+  .card {
+    background-color: var(--color-white);
+    border-radius: 1rem;
+    border: 1px solid rgba(139, 111, 71, 0.1);
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem;
+  }
+
+  .table-container {
+    background-color: var(--color-white);
+    border-radius: 1rem;
+    border: 1px solid rgba(139, 111, 71, 0.1);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+  }
+
+  .table-header {
+    background-color: var(--color-beige);
+    border-bottom: 1px solid rgba(139, 111, 71, 0.1);
+    padding: 0.75rem 1.5rem;
+    text-align: left;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text-medium);
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .table-cell {
+    padding: 1rem 1.5rem;
+    font-size: 0.875rem;
+    color: var(--color-text-medium);
+    border-bottom: 1px solid rgba(139, 111, 71, 0.05);
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
